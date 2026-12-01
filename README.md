@@ -1,5 +1,8 @@
 # Boost — Your Tech Career
 
+> [!NOTE]
+> We still teach beginners. We've just separated the tracks: [Learn GameDev](https://github.com/rwxrob/learn-gamedev) covers HTML5 game development, and [Learn Hacking](https://github.com/rwxrob/learn-hacking) covers ops and apps.
+
 A collection of tips, tricks, ideas, and wisdom to help move your technical career forward. Drawing from personal experience in systems development and operations, this repo shares discoveries that may be relevant to your goals. Join the community forums to share your own insights and learn from others.
 
 [Start Here](docs/README.md)
