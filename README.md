@@ -1,7 +1,7 @@
-# Boost — Your Tech Career
+# Boost — your tech career
 
 > [!NOTE]
-> We still teach beginners. We've just separated the tracks: [Learn GameDev](https://github.com/rwxrob/learn-gamedev) covers HTML5 game development, and [Learn Hacking](https://github.com/rwxrob/learn-hacking) covers ops and apps.
+> We still teach beginners. We've just separated the tracks: [Learn GameDev](https://github.com/rwxrob/learn-gamedev) covers HTML5 game development, and [Learn Hacking](https://github.com/rwxrob/learn-hacking) covers ops and apps. This is consistent with how we did SKILSTAK originally targeted primarily at younger learners having fun (without a lot of thought about future careers). We hope you'll join us.
 
 A collection of tips, tricks, ideas, and wisdom to help move your technical career forward. Drawing from personal experience in systems development and operations, this repo shares discoveries that may be relevant to your goals. Join the community forums to share your own insights and learn from others.
 
